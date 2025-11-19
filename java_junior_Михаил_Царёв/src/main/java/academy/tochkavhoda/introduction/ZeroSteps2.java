@@ -146,7 +146,7 @@ public class ZeroSteps2 {
             n++;
             term = 4.0 * Math.pow(-1, n + 1) / (2 * n - 1);
         } while (Math.abs(term) >= 1E-8);
-        // Суммируем все члены до последнего
+        
         sum = 0.0;
         n = 0;
         do {
@@ -159,7 +159,7 @@ public class ZeroSteps2 {
 
     public double calculateCircleSquare(double length, int count) {
         Random rand = new Random();
-        int k = 0; // количество точек внутри круга
+        int k = 0; 
         double radius = length / 2.0;
         double centerX = length / 2.0;
         double centerY = length / 2.0;

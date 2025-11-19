@@ -2,7 +2,7 @@ package academy.tochkavhoda.introduction;
 
 public class ZeroSteps4
 {
-    // 1. Возвращает минимальное значение в матрице или Integer.MAX_VALUE, если матрица пуста
+    
     public int min(int[][] matrix) {
         int minVal = Integer.MAX_VALUE;
         boolean found = false;
@@ -17,7 +17,7 @@ public class ZeroSteps4
         return found ? minVal : Integer.MAX_VALUE;
     }
 
-    // 2. Возвращает максимальное значение в матрице или Integer.MIN_VALUE, если матрица пуста
+    
     public int max(int[][] matrix) {
         int maxVal = Integer.MIN_VALUE;
         boolean found = false;
@@ -32,7 +32,7 @@ public class ZeroSteps4
         return found ? maxVal : Integer.MIN_VALUE;
     }
 
-    // 3. Проверяет наличие значения в матрице
+    
     public boolean find(int[][] matrix, int value) {
         for (int[] row : matrix) {
             for (int num : row) {
@@ -44,7 +44,7 @@ public class ZeroSteps4
         return false;
     }
 
-    // 4. Проверяет, что все строки строго убывают
+    
     public boolean isSortedDescendant(int[][] matrix) {
         for (int[] row : matrix) {
             for (int i = 0; i < row.length - 1; i++) {
@@ -56,7 +56,7 @@ public class ZeroSteps4
         return true;
     }
 
-    // 5. Подсчитывает строки, не содержащие нулевых элементов
+    
     public int hasNoZeroRows(int[][] matrix) {
         int count = 0;
         for (int[] row : matrix) {
@@ -74,7 +74,7 @@ public class ZeroSteps4
         return count;
     }
 
-    // 6. Проверяет наличие хотя бы одной строки, состоящей только из нулей
+    
     public boolean hasFullZeroRow(int[][] matrix) {
         for (int[] row : matrix) {
             boolean allZero = true;
@@ -91,12 +91,12 @@ public class ZeroSteps4
         return false;
     }
 
-    // 7. Проверяет симметричность матрицы относительно главной диагонали
+    
     public boolean isSymmetric(int[][] matrix) {
         int size = matrix.length;
         for (int i = 0; i < size; i++) {
             if (matrix[i].length != matrix.length) {
-                // Не квадратная матрица не может быть симметричной
+                
                 return false;
             }
         }
@@ -112,7 +112,7 @@ public class ZeroSteps4
         return true;
     }
 
-    // 8. Максимальное значение на главной диагонали
+    
     public int mainDiagonalMax(int[][] matrix) {
         int maxVal = Integer.MIN_VALUE;
         int len = Math.min(matrix.length, matrix[0].length);
@@ -126,7 +126,7 @@ public class ZeroSteps4
         return (matrix.length == 0 || matrix[0].length == 0) ? Integer.MIN_VALUE : maxVal;
     }
 
-    // 9. Сумма положительных элементов главной диагонали
+    
     public int mainDiagonalPositivesSum(int[][] matrix) {
         int sum = 0;
         int len = Math.min(matrix.length, matrix[0].length);
@@ -138,7 +138,7 @@ public class ZeroSteps4
         return sum;
     }
 
-    // 10. Максимальное значение на побочной диагонали
+    
     public int secondaryDiagonalMax(int[][] matrix) {
         int maxVal = Integer.MIN_VALUE;
         int n = Math.min(matrix.length, matrix[0].length);
@@ -153,7 +153,7 @@ public class ZeroSteps4
         return (matrix.length == 0 || matrix[0].length == 0) ? Integer.MIN_VALUE : maxVal;
     }
 
-    // 11. Сумма положительных элементов побочной диагонали
+    
     public int secondaryDiagonalPositivesSum(int[][] matrix) {
         int sum = 0;
         int n = Math.min(matrix.length, matrix[0].length);
@@ -166,7 +166,7 @@ public class ZeroSteps4
         return sum;
     }
 
-    // 12. Сумма двух матриц одинакового размера
+    
     public int[][] matrixSum(int[][] matrix1, int[][] matrix2) {
         int maxRows = Math.max(matrix1.length, matrix2.length);
         int[][] result = new int[maxRows][];
@@ -184,7 +184,7 @@ public class ZeroSteps4
         return result;
     }
 
-    // 13. Транспонирование квадратной матрицы
+    
     public void transpose(int[][] matrix) {
         int n = matrix.length;
         for (int i = 0; i < n; i++) {
@@ -198,7 +198,7 @@ public class ZeroSteps4
         }
     }
 
-    // 14. Меняет местами четные и нечетные строки
+    
     public void interchange(int[][] matrix) {
         int rowCount = matrix.length;
         for (int i = 0; i < rowCount; i += 2) {
@@ -211,7 +211,7 @@ public class ZeroSteps4
         }
     }
 
-    // 15. Преобразование в линейный массив по строкам
+    
     public int[] toLinearByRow(int[][] matrix) {
         int totalLength = 0;
         for (int[] row : matrix) {
@@ -227,7 +227,7 @@ public class ZeroSteps4
         return result;
     }
 
-    // 16. Преобразование в линейный массив по столбцам (только для квадратных)
+    
     public int[] toLinearByColumn(int[][] matrix) {
         int size = matrix.length;
         int totalLength = 0;
@@ -246,7 +246,7 @@ public class ZeroSteps4
         return result;
     }
 
-    // 17. Преобразование верхнего треугольника в линейный массив
+    
     public int[] toLinearByRowUpperTriangle(int[][] matrix) {
         int size = matrix.length;
         int count = 0;
@@ -264,7 +264,7 @@ public class ZeroSteps4
         return result;
     }
 
-    // 18. Сумма элементов до появления barrier в каждой строке
+    
     public int sumUntilNotFoundInRow(int[][] matrix, int barrier) {
         int sum = 0;
         for (int[] row : matrix) {
@@ -278,7 +278,7 @@ public class ZeroSteps4
         return sum;
     }
 
-    // 19. Общая сумма элементов до появления barrier во всей матрице
+    
     public int sumUntilNotFound(int[][] matrix, int barrier) {
         int sum = 0;
         for (int[] row : matrix) {

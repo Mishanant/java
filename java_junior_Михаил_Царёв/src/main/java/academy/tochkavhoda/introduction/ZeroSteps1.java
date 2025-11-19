@@ -12,11 +12,11 @@ class ZeroSteps1 {
     }
 
     public int div(int x, int y) {
-        return x / y; // Гарантируется, что y != 0
+        return x / y; 
     }
 
     public int mod(int x, int y) {
-        return x % y; // Гарантируется, что y != 0
+        return x % y; 
     }
 
     public boolean isEqual(int x, int y) {
@@ -44,12 +44,12 @@ class ZeroSteps1 {
 
     public long calculate15Degree(int number) {
         long a = (long) number;
-        long a2 = a * a;           // number^2
-        long a4 = a2 * a2;         // number^4
-        long a8 = a4 * a4;         // number^8
-        long a10 = a8 * a2;        // number^{10}
-        long a14 = a10 * a4;       // number^{14}
-        long result = a14 * a;     // number^{15}
+        long a2 = a * a;           
+        long a4 = a2 * a2;         
+        long a8 = a4 * a4;         
+        long a10 = a8 * a2;        
+        long a14 = a10 * a4;       
+        long result = a14 * a;     
         return result;
     }
 
@@ -61,14 +61,14 @@ class ZeroSteps1 {
         return Math.sqrt(Math.abs(number));
     }
 
-    // 13. Проверяет, существует ли треугольник с такими сторонами
+    
     public boolean isTriangleExist(int side1, int side2, int side3) {
         return (side1 + side2 > side3) &&
                 (side2 + side3 > side1) &&
                 (side1 + side3 > side2);
     }
 
-    // 14. Возвращает произведение цифр четырехзначного числа
+    
     public int getDigitsProduction(int number) {
         int digit1 = Math.abs(number / 1000);
         int digit2 = Math.abs((number / 100) % 10);
@@ -77,28 +77,28 @@ class ZeroSteps1 {
         return digit1 * digit2 * digit3 * digit4;
     }
 
-    // 15. Проверяет, может ли круг поместиться внутри квадрата без касания
+    
     public boolean isCircleInsideSquare(int radius, int side) {
-        // Для размещения без касания диаметр круга должен быть меньше или равен стороне квадрата
+        
         return 2 * radius < side;
     }
 
-    // 16. Возвращает символ по коду
+    
     public char getCharByCode(short code) {
         return (char) code;
     }
 
-    // 17. Возвращает код символа
+    
     public short getCodeByChar(char character) {
         return (short) character;
     }
 
-    // 18. Возвращает символ с кодом, на offset больше чем у ch
+    
     public char getCharByCodeAndOffset(char ch, short offset) {
         return (char) (ch + offset);
     }
 
-    // 19. Проверяет, больше или равно ли код ch1 коду ch2
+    
     public boolean isGreaterOrEqual(char ch1, char ch2) {
         return ch1 >= ch2;
     }

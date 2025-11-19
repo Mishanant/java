@@ -9,18 +9,12 @@ public class CircleFactory {
         return new Circle(center, radius);
     }
 
-    /**
-     * Возвращает количество созданных окружностей.
-     *
-     * @return Количество созданных окружностей.
-     */
+    
     public static int getCircleCount() {
         return circleCount;
     }
 
-    /**
-     * Сбрасывает счетчик созданных окружностей на 0.
-     */
+    
     public static void reset() {
         circleCount = 0;
     }

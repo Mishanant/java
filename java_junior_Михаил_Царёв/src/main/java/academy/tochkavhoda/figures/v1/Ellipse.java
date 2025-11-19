@@ -7,7 +7,7 @@ public class Ellipse {
     private int xAxis;
     private int yAxis;
 
-    // Конструкторы и остальные методы остаются как в первом варианте
+    
     public Ellipse(Point center, int xAxis, int yAxis) {
         this.center = new Point(center.getX(), center.getY());
         this.xAxis = Math.max(1, xAxis);
@@ -90,13 +90,13 @@ public class Ellipse {
         double a = xAxis / 2.0;
         double b = yAxis / 2.0;
 
-        // Простая приближенная формула
+        
         return 2 * Math.PI * Math.sqrt((a * a + b * b) / 2);
     }
 
-    // ВАРИАНТ 1: Проверка через ограничивающий прямоугольник
+    
     public boolean isInside(int x, int y) {
-        // Временно добавим вывод для диагностики
+        
         System.out.println("Testing point (" + x + ", " + y + ") with ellipse: center=(" +
                 center.getX() + ", " + center.getY() + "), axes=(" +
                 xAxis + ", " + yAxis + ")");

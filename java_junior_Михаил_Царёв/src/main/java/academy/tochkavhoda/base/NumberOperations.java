@@ -43,7 +43,7 @@ public class NumberOperations {
     public static BigDecimal calculateDensity(BigDecimal weight, BigDecimal volume, BigDecimal min, BigDecimal max) {
         if (volume.compareTo(BigDecimal.ZERO) == 0) return null;
 
-        // Use DECIMAL128 for consistent precision
+        
         BigDecimal density = weight.divide(volume, MathContext.DECIMAL128);
 
         if (density.compareTo(min) >= 0 && density.compareTo(max) <= 0) {
